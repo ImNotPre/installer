@@ -8,13 +8,13 @@ It is a relatively simple script for people to make installers and auto-updaters
 
 # Set Up
 
-To set this up and get it to work, you will need only *need* Python 3 and the Python Library "request." 
+To set this up and get it to work, you will need only *need* Python 3 and the Python Library "request." (To install it, do `pip install requests` in the console.)
 
 You will also need a place to host files. Any file hosting works, however using GitHub releases or your own website is recommended.
 
 To change the name of the application, as well as the executable program file and version text file, you will need to open up the file and configure where it says "APP_NAME", "VERSION_URL", and "EXE_URL".
 
-If you want to convert the "autoupdater.py" file to be an executable program file (.exe), then use a tool like [PyInstaller](https://pyinstaller.org/en/stable/) or [Auto Py To Exe](https://pypi.org/project/auto-py-to-exe/) (recommended)
+If you want to convert the "autoupdater.py" file to be an executable program file (.exe), and for users to not need Python to run it, then use a tool like [PyInstaller](https://pyinstaller.org/en/stable/) or [Auto Py To Exe](https://pypi.org/project/auto-py-to-exe/) (recommended)
 
 # Other
 
